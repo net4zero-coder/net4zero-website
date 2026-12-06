@@ -45,3 +45,18 @@
 /kaucja-za-puszki
 /gdzie-oddac-butelki
 /jak-dziala-recyklomat
+
+# P1-E — skrocone tytuly
+/dla-mieszkancow
+/operatorzy-systemu-kaucyjnego
+/bon-kaucyjny
+/11-dobrych-praktyk-antyfraudowych
+/rok-2026-pierwszy-pelny-rok-systemu
+/fraudy-w-systemie-kaucyjnym
+/gdzie-oddac-szklane-butelki
+/slownik/handling-fee-vs-clearing-fee
+/slownik/goz
+/slownik/recykling-osiedlowy
+/slownik/ipz
+/slownik/bdo
+/slownik/opakowanie-kaucyjne
