@@ -155,7 +155,7 @@
     {
       "source": "/slownik/cbdok",
       "destination": "/cbdok-centralna-baza-danych-opakowan",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/rodo",
