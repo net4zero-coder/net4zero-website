@@ -37,3 +37,11 @@
 /anatomia-wdrozenia-recyklomatu
 /ustawa-kaucyjna-2025
 /slownik/esg
+
+# P1-C — nowa strona i sekcja w slowniku
+/czy-mozna-zgniatac-butelki
+/slownik/kaucja
+/wiedza
+/kaucja-za-puszki
+/gdzie-oddac-butelki
+/jak-dziala-recyklomat
