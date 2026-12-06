@@ -82,3 +82,14 @@
 /dla-spoldzielni
 /slownik/goz
 /o-nas
+
+# Decyzja 07.12.2026 — bez terminow wdrozenia na stronie
+/
+/anatomia-wdrozenia-recyklomatu
+/dla-mieszkancow
+/dla-spoldzielni
+/punkt-pod-klucz
+/recyklomat-osiedlowy-vs-sklep
+/recyklomat-spoldzielnia-ipz
+/slownik/rvm
+/wiedza
