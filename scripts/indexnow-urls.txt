@@ -1,10 +1,39 @@
 # Adresy zmienione w etapie SEO P0 — do zgłoszenia przez IndexNow
 # PO wdrożeniu na produkcję: node scripts/indexnow.mjs
 # Jedna ścieżka na linię, # to komentarz.
-/
-/wiedza
+
+# P0-A1 — scalenie CBDOK (strona docelowa) + usunięty /slownik/cbdok (301)
 /cbdok-centralna-baza-danych-opakowan
-/maszyny-rvm-minimalne-standardy
+/slownik/cbdok
+
+# P0-A2 — rozdzielenie RVM (definicja) i standardów RVM
 /slownik/rvm
+/maszyny-rvm-minimalne-standardy
+
+# P0-A3 — rozdzielenie oferty dla spółdzielni i statusu IPZ
 /dla-spoldzielni
 /recyklomat-spoldzielnia-ipz
+
+# P0-C1 — zasada 3.2 (zgniatanie: butelka PET vs puszka)
+/gdzie-oddac-butelki
+/jak-dziala-recyklomat
+/kaucja-za-puszki
+/system-kaucyjny-warszawa
+/system-kaucyjny-krakow
+/system-kaucyjny-wroclaw
+/system-kaucyjny-lodz
+/system-kaucyjny-poznan
+
+# P0-C2 — przeramowanie porównania sklep / osiedle
+/recyklomat-osiedlowy-vs-sklep
+
+# P0-C3 — zasada 3.4 (gminy)
+/dla-gmin
+/pakiet-miasto
+
+# P0-C4 i P0-C5 — liczby bez źródła, grep kontrolny, usunięte linki do briefu
+/
+/wiedza
+/anatomia-wdrozenia-recyklomatu
+/ustawa-kaucyjna-2025
+/slownik/esg
