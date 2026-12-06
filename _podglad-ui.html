@@ -147,6 +147,118 @@ h2{font-size:20px;font-weight:700;letter-spacing:-.01em}
 .c-ico{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;color:#0F172A}
 .c-ico svg{width:24px;height:24px}
 
+
+/* ============================================================
+   KIERUNEK D — MATERIAL
+   Nie styl, tylko fizyka: jedno zrodlo swiatla, drabina cieni
+   z poprawna penumbra, krawedz kontaktowa, ziarno. Chroma w dol.
+   ============================================================ */
+:root{
+  --d-grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");
+}
+.d-btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:13px 24px;
+  border-radius:7px;font-size:15px;font-weight:600;line-height:1.2;color:#F3F7F4;border:0;cursor:pointer;
+  background:
+    radial-gradient(120% 150% at 20% -20%, rgba(255,255,255,.20) 0%, rgba(255,255,255,0) 48%),
+    linear-gradient(180deg,#38743F 0%,#2C6034 54%,#245129 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.22),
+    inset 0 -1px 0 rgba(0,0,0,.38),
+    inset 0 0 0 1px rgba(10,30,14,.55),
+    0 .5px .6px -.4px rgba(12,30,16,.32),
+    0 1.6px 1.9px -.8px rgba(12,30,16,.29),
+    0 4px 4.6px -1.2px rgba(12,30,16,.25),
+    0 9px 10px -1.7px rgba(12,30,16,.20),
+    0 18px 22px -2.2px rgba(12,30,16,.13);
+  transition:background .22s ease,box-shadow .22s ease,transform .13s cubic-bezier(.2,.7,.3,1)}
+.d-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:var(--d-grain);background-size:140px 140px;opacity:.26;mix-blend-mode:overlay}
+.d-btn > *{position:relative;z-index:1}
+.d-btn:hover{transform:translateY(-1.5px);
+  background:
+    radial-gradient(120% 150% at 20% -20%, rgba(255,255,255,.26) 0%, rgba(255,255,255,0) 48%),
+    linear-gradient(180deg,#3D7E45 0%,#306838 54%,#275630 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.26),
+    inset 0 -1px 0 rgba(0,0,0,.38),
+    inset 0 0 0 1px rgba(10,30,14,.55),
+    0 .6px .8px -.4px rgba(12,30,16,.30),
+    0 2px 2.4px -.8px rgba(12,30,16,.28),
+    0 5.4px 6.2px -1.2px rgba(12,30,16,.25),
+    0 13px 15px -1.7px rgba(12,30,16,.21),
+    0 27px 34px -2.2px rgba(12,30,16,.15)}
+.d-btn:active{transform:translateY(.5px);
+  background:linear-gradient(180deg,#245129 0%,#2A5C31 100%);
+  box-shadow:
+    inset 0 2px 5px rgba(0,0,0,.42),
+    inset 0 0 0 1px rgba(10,30,14,.6),
+    0 .5px .6px -.4px rgba(12,30,16,.3),
+    0 1.2px 1.4px -.9px rgba(12,30,16,.2)}
+.d-btn:focus-visible{outline:2px solid #0F172A;outline-offset:3px}
+.d-btn[disabled]{background:linear-gradient(180deg,#DCE1E4 0%,#CFD6DA 100%);color:#98A3AA;cursor:not-allowed;transform:none;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 0 0 1px rgba(15,23,42,.10),0 1px 1px rgba(15,23,42,.06)}
+
+.d-btn2{position:relative;display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:7px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#1B2B33;cursor:pointer;border:0;
+  background:
+    radial-gradient(120% 150% at 20% -20%, rgba(255,255,255,.9) 0%, rgba(255,255,255,0) 52%),
+    linear-gradient(180deg,#F4F6F7 0%,#E3E8EB 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.95),
+    inset 0 -1px 0 rgba(15,23,42,.10),
+    inset 0 0 0 1px rgba(15,23,42,.16),
+    0 .5px .6px -.4px rgba(15,23,42,.18),
+    0 1.6px 1.9px -.8px rgba(15,23,42,.15),
+    0 4px 4.6px -1.2px rgba(15,23,42,.12),
+    0 9px 10px -1.7px rgba(15,23,42,.08);
+  transition:background .22s,box-shadow .22s,transform .13s}
+.d-btn2::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:var(--d-grain);background-size:140px 140px;opacity:.14;mix-blend-mode:multiply}
+.d-btn2 > *{position:relative;z-index:1}
+.d-btn2:hover{transform:translateY(-1.5px);background:linear-gradient(180deg,#F8FAFB 0%,#E8EDF0 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(15,23,42,.10),inset 0 0 0 1px rgba(15,23,42,.22),
+    0 .6px .8px -.4px rgba(15,23,42,.18),0 2px 2.4px -.8px rgba(15,23,42,.15),
+    0 5.4px 6.2px -1.2px rgba(15,23,42,.13),0 13px 15px -1.7px rgba(15,23,42,.10)}
+.d-btn2:active{transform:translateY(.5px);background:#DDE3E7;
+  box-shadow:inset 0 2px 5px rgba(15,23,42,.18),inset 0 0 0 1px rgba(15,23,42,.2)}
+.d-btn2:focus-visible{outline:2px solid #2C6034;outline-offset:3px}
+
+.d-btn3{display:inline-flex;align-items:center;gap:8px;padding:13px 10px;border-radius:5px;
+  font-size:15px;font-weight:600;color:#2A3C45;background:transparent;border:0;cursor:pointer;
+  box-shadow:inset 0 -1px 0 rgba(42,60,69,.22);transition:box-shadow .2s,color .2s}
+.d-btn3:hover{color:#15222A;box-shadow:inset 0 -1.5px 0 rgba(42,60,69,.65)}
+.d-btn3:focus-visible{outline:2px solid #2C6034;outline-offset:2px}
+
+/* ikona D: bez babelka, cienszy obrys, wlasny cien kontaktowy */
+.d-ico{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;color:#2A3C45}
+.d-ico svg{width:26px;height:26px;filter:drop-shadow(0 1px 0 rgba(255,255,255,.9)) drop-shadow(0 1.5px 2px rgba(15,23,42,.22))}
+.d-ico .acc{stroke:#2C6034}
+
+/* kafelek materialowy pod ikone (wariant z pojemnikiem) */
+.d-ico-tile{width:46px;height:46px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;
+  position:relative;color:#2A3C45;
+  background:radial-gradient(120% 150% at 22% -15%, rgba(255,255,255,.95) 0%, rgba(255,255,255,0) 55%),
+    linear-gradient(180deg,#F6F8F9 0%,#E6EBEE 100%);
+  box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(15,23,42,.13),
+    0 .5px .6px -.4px rgba(15,23,42,.16),0 1.6px 1.9px -.8px rgba(15,23,42,.13),
+    0 4px 4.6px -1.2px rgba(15,23,42,.10),0 9px 10px -1.7px rgba(15,23,42,.07)}
+.d-ico-tile::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:var(--d-grain);background-size:140px 140px;opacity:.13;mix-blend-mode:multiply}
+.d-ico-tile svg{width:24px;height:24px;position:relative;z-index:1}
+
+/* tlo sekcji do sprawdzenia przycisku na zdjeciowym podlozu */
+.photo-bed{border-radius:12px;padding:30px;position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#C9CFCB 0%,#A9B3AD 45%,#8E9A95 100%)}
+.photo-bed::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:var(--d-grain);background-size:140px 140px;opacity:.3;mix-blend-mode:overlay}
+.dark .d-btn2{color:#E6EDF0;
+  background:radial-gradient(120% 150% at 20% -20%, rgba(255,255,255,.14) 0%, rgba(255,255,255,0) 50%),
+    linear-gradient(180deg,#2A3747 0%,#1C2736 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(0,0,0,.5),
+    0 2px 3px rgba(0,0,0,.4),0 10px 20px -8px rgba(0,0,0,.6)}
+.dark .d-ico{color:#C9D4DA}
+.dark .d-ico svg{filter:drop-shadow(0 1px 0 rgba(255,255,255,.08)) drop-shadow(0 2px 3px rgba(0,0,0,.6))}
+
 /* ikony na ciemnym tle */
 .dark .a-ico{background:#121E35;border-color:rgba(255,255,255,.12);color:#81C784;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 4px 10px -8px #000}
@@ -290,6 +402,48 @@ h2{font-size:20px;font-weight:700;letter-spacing:-.01em}
     </div>
   </div>
 
+
+  <!-- ===================== D ===================== -->
+  <div class="panel">
+    <span class="tag">Kierunek D</span>
+    <h2 style="margin-top:6px">Materiał</h2>
+    <p class="note" style="margin-top:8px">
+      Nie kolejny styl — fizyka. Jedno źródło światła, drabina pięciu cieni z poprawną penumbrą
+      (cień bliżej obiektu jest ostry i ciemny, dalszy rozmyty i słaby), krawędź kontaktowa o 1&nbsp;px,
+      refleks tylko w lewym górnym rogu, i ziarno — to ostatnie jest największą różnicą między renderem a grafiką wektorową.
+      Zieleń zeszła z chromy (#2C6034 zamiast #4CAF50), bo nasycenie to pierwszy sygnał „gra".
+      Ikony cieńsze (1,35), z własnym cieniem kontaktowym, akcent tylko na jednym elemencie.
+    </p>
+    <div class="row">
+      <button class="d-btn"><span>Wydzierżaw nam teren</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12 6 6 6-6 6"/></svg>
+      </button>
+      <button class="d-btn2"><span>Zainwestuj w sieć RVM</span></button>
+      <button class="d-btn3">Zobacz FAQ</button>
+      <button class="d-btn" disabled><span>Wysłano</span></button>
+    </div>
+    <div class="iconrow">
+      <span class="iconcell"><span class="d-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.1c0 4.3-2.9 7.8-7 8.7-4.1-.9-7-4.4-7-8.7V6l7-2.8Z"/><path class="acc" stroke-width="1.7" d="m9.2 11.6 2 2 3.7-3.9"/></svg>
+      </span>bez pojemnika</span>
+      <span class="iconcell"><span class="d-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.4c0 5.1-7.5 10.6-7.5 10.6S4.5 15.5 4.5 10.4a7.5 7.5 0 0 1 15 0Z"/><circle class="acc" stroke-width="1.7" cx="12" cy="10.2" r="2.6"/></svg>
+      </span>lokalizacja</span>
+      <span class="iconcell"><span class="d-ico-tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 12a7.4 7.4 0 0 1 12.6-5.2l2.3 2.2"/><path d="M19.5 4.3v4.7h-4.7"/><path d="M19.4 12a7.4 7.4 0 0 1-12.6 5.2L4.5 15"/><path d="M4.5 19.7V15h4.7"/></svg>
+      </span>kafelek</span>
+      <span class="iconcell"><span class="d-ico-tile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5h12v9H3z"/><path d="M15 10.5h3.4l2.6 3v3H15z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+      </span>logistyka</span>
+    </div>
+    <div class="swatchline"></div>
+    <p class="note" style="margin-top:0"><b>Próba prawdy:</b> ten sam przycisk na podłożu o teksturze zdjęcia. Jeśli trzyma się tła, materiał działa.</p>
+    <div class="photo-bed" style="margin-top:14px">
+      <button class="d-btn"><span>Wydzierżaw nam teren</span></button>
+      <button class="d-btn2" style="margin-left:12px"><span>Zainwestuj w sieć RVM</span></button>
+    </div>
+  </div>
+
   <!-- ===================== NA CIEMNYM TLE ===================== -->
   <div class="panel dark">
     <span class="tag">Kontrola</span>
@@ -298,6 +452,7 @@ h2{font-size:20px;font-weight:700;letter-spacing:-.01em}
       <button class="a-btn">A — Głębia</button>
       <button class="b-btn">B — Światło</button>
       <button class="c-btn" style="background:#fff;color:#0F172A">C — Grafit</button>
+      <button class="d-btn"><span>D — Materiał</span></button>
     </div>
     <div class="iconrow">
       <span class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.1c0 4.3-2.9 7.8-7 8.7-4.1-.9-7-4.4-7-8.7V6l7-2.8Z"/><path d="m9.2 11.6 2 2 3.7-3.9"/></svg></span>
