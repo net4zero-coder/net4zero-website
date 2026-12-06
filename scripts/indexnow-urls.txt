@@ -60,3 +60,25 @@
 /slownik/ipz
 /slownik/bdo
 /slownik/opakowanie-kaucyjne
+
+# P1-A — nowa strona sprzedazowa dla inwestora (+ link z menu i sekcji inwestorskiej)
+/punkt-pod-klucz
+/
+
+# P1-B — linkowanie frazowe do strony glownej
+/gdzie-oddac-butelki
+/gdzie-oddac-szklane-butelki
+/jak-dziala-recyklomat
+/kaucja-za-puszki
+/zwrot-kaucji-gotowka-karta
+/slownik/kaucja
+/slownik/opakowanie-kaucyjne
+/slownik/recykling-osiedlowy
+/slownik/rvm
+
+# P1-F — artykul o platformie + domkniecie slabo linkowanych stron
+/zarzadzanie-siecia-punktow-zbiorki
+/wiedza
+/dla-spoldzielni
+/slownik/goz
+/o-nas
