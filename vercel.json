@@ -153,6 +153,11 @@
       "permanent": true
     },
     {
+      "source": "/slownik/cbdok",
+      "destination": "/cbdok-centralna-baza-danych-opakowan",
+      "permanent": true
+    },
+    {
       "source": "/rodo",
       "destination": "/klauzula-rodo",
       "permanent": true

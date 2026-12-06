@@ -349,7 +349,6 @@ NET4ZERO jako IPZ podpisuje umowę z jednym z 7 operatorów (lista w SEKCJI 2). 
 - /slownik/handling-fee — wynagrodzenie IPZ
 - /slownik/kaucja — stawki, mechanizm
 - /slownik/bdo — Baza Danych o Odpadach
-- /slownik/cbdok — Centralna Baza Danych Opakowań Kaucyjnych
 - /slownik/goz — Gospodarka Obiegu Zamkniętego
 - /slownik/esg — Environmental Social Governance
 - /slownik/opakowanie-kaucyjne — typy + sygnatura
