@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Podgląd kierunków UI — przyciski i ikony (wewnętrzne)</title>
+<link rel="stylesheet" href="/output.css">
+<style>
+:root{
+  --n4z-green:#4CAF50; --n4z-blue:#03A9F4; --n4z-cream:#F0E5D8; --n4z-dark:#0F172A;
+}
+body{font-family:'Inter',system-ui,sans-serif;background:#F8FAFC;color:#0F172A;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:48px 24px 96px}
+h1{font-size:30px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.lead{color:#475569;font-size:15px;line-height:1.65;max-width:68ch}
+.panel{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:28px;margin-top:22px}
+.panel.dark{background:#0F172A;border-color:#1E293B}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#64748B}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:18px}
+.note{font-size:13px;color:#64748B;line-height:1.6;margin-top:14px}
+.note b{color:#334155}
+.grid2{display:grid;gap:22px}
+@media(min-width:900px){.grid2{grid-template-columns:1fr 1fr}}
+.swatchline{height:1px;background:#E2E8F0;margin:26px 0}
+.iconrow{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.iconcell{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;color:#64748B}
+
+/* ============ STAN OBECNY (BEFORE) ============ */
+.gradient-n4z{background:linear-gradient(135deg,#4CAF50 0%,#03A9F4 100%)}
+.old-primary{display:inline-block;padding:16px 32px;border-radius:.5rem;color:#fff;font-weight:600;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}
+.old-primary:hover{opacity:.9}
+.old-secondary{display:inline-block;padding:16px 32px;border-radius:.5rem;background:#fff;
+  border:2px solid #0F172A;color:#0F172A;font-weight:600;transition:all .15s}
+.old-secondary:hover{background:#0F172A;color:#fff}
+.old-orb{width:56px;height:56px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:900;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse at 34% 28%,#81C784 0%,#66BB6A 10%,#4CAF50 24%,#26C6DA 46%,#1565C0 68%,#0D47A1 90%);
+  box-shadow:inset 0 2px 4px rgba(255,255,255,.55),inset 0 -3px 8px rgba(0,0,0,.35),
+    0 0 0 2.5px rgba(255,255,255,.92),0 0 0 5.5px #78909C,0 0 0 7px rgba(176,213,224,.4),
+    0 10px 28px -4px rgba(3,169,244,.55),0 4px 10px -2px rgba(76,175,80,.38)}
+.old-stat{width:56px;height:56px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,rgba(76,175,80,.14) 0%,rgba(3,169,244,.14) 100%);
+  color:#03A9F4;border:1.5px solid rgba(3,169,244,.18)}
+.old-stat svg{width:26px;height:26px}
+
+/* ============================================================
+   KIERUNEK A — GLEBIA
+   Lita, ciemniejsza zielen marki. Swiatlo z gory: jasna krawedz
+   gorna, ciemna dolna. Cien kierunkowy, waski. Promien 6px.
+   ============================================================ */
+.a-btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:6px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#fff;border:0;cursor:pointer;
+  background:linear-gradient(180deg,#48A94D 0%,#2E7D32 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 -1px 0 rgba(0,0,0,.20),
+    0 1px 1px rgba(14,36,18,.22),0 6px 12px -6px rgba(14,36,18,.50);
+  transition:background .18s ease,box-shadow .18s ease,transform .12s cubic-bezier(.2,.7,.3,1)}
+.a-btn:hover{background:linear-gradient(180deg,#52B357 0%,#34873A 100%);transform:translateY(-1px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.36),inset 0 -1px 0 rgba(0,0,0,.22),
+    0 2px 2px rgba(14,36,18,.20),0 11px 20px -8px rgba(14,36,18,.55)}
+.a-btn:active{transform:translateY(0);background:#2A7430;
+  box-shadow:inset 0 2px 5px rgba(0,0,0,.30),0 1px 1px rgba(14,36,18,.18)}
+.a-btn:focus-visible{outline:2px solid #0F172A;outline-offset:3px}
+.a-btn[disabled]{background:#CBD5E1;color:#F1F5F9;box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+  cursor:not-allowed;transform:none}
+.a-btn2{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:6px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#1E293B;cursor:pointer;
+  background:linear-gradient(180deg,#FFF 0%,#F6F8FA 100%);border:1px solid #CBD5E1;
+  box-shadow:inset 0 1px 0 #fff,0 1px 1px rgba(15,23,42,.06),0 5px 10px -6px rgba(15,23,42,.25);
+  transition:background .18s,border-color .18s,box-shadow .18s,transform .12s}
+.a-btn2:hover{background:linear-gradient(180deg,#FFF 0%,#EEF2F6 100%);border-color:#94A3B8;transform:translateY(-1px);
+  box-shadow:inset 0 1px 0 #fff,0 2px 2px rgba(15,23,42,.06),0 9px 16px -8px rgba(15,23,42,.30)}
+.a-btn2:active{transform:translateY(0);background:#E9EEF3;box-shadow:inset 0 2px 4px rgba(15,23,42,.12)}
+.a-btn2:focus-visible{outline:2px solid #2E7D32;outline-offset:3px}
+.a-btn3{display:inline-flex;align-items:center;gap:7px;padding:12px 14px;border-radius:6px;
+  font-size:15px;font-weight:600;color:#334155;background:transparent;border:0;cursor:pointer;transition:background .15s,color .15s}
+.a-btn3:hover{background:#EEF2F6;color:#0F172A}
+.a-btn3:focus-visible{outline:2px solid #2E7D32;outline-offset:2px}
+.a-ico{width:42px;height:42px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;border:1px solid rgba(15,23,42,.10);
+  box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(15,23,42,.07),0 4px 10px -8px rgba(15,23,42,.4);color:#2E7D32}
+.a-ico svg{width:22px;height:22px}
+
+/* ============================================================
+   KIERUNEK B — SWIATLO
+   Gradient marki zostaje, ale przygaszony i uporzadkowany.
+   Twarda krawedz dolna, cien tylko w dol. Promien 8px.
+   ============================================================ */
+.b-btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:8px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#fff;border:0;cursor:pointer;position:relative;
+  background:linear-gradient(135deg,#43A047 0%,#0288D1 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32),inset 0 -1.5px 0 rgba(1,61,96,.38),
+    0 1px 1px rgba(2,60,90,.22),0 8px 16px -9px rgba(2,96,150,.65);
+  transition:box-shadow .2s ease,filter .2s ease,transform .12s cubic-bezier(.2,.7,.3,1)}
+.b-btn:hover{filter:saturate(1.08) brightness(1.05);transform:translateY(-1px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1.5px 0 rgba(1,61,96,.4),
+    0 2px 3px rgba(2,60,90,.2),0 14px 24px -10px rgba(2,96,150,.72)}
+.b-btn:active{transform:translateY(0);filter:brightness(.95);
+  box-shadow:inset 0 2px 5px rgba(1,50,80,.35),0 1px 1px rgba(2,60,90,.2)}
+.b-btn:focus-visible{outline:2px solid #0F172A;outline-offset:3px}
+.b-btn[disabled]{background:#CBD5E1;color:#F1F5F9;filter:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+  cursor:not-allowed;transform:none}
+.b-btn2{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:8px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#0B5F86;cursor:pointer;background:#fff;
+  border:1px solid rgba(2,136,209,.35);
+  box-shadow:inset 0 1px 0 #fff,0 1px 1px rgba(2,60,90,.06),0 6px 12px -9px rgba(2,96,150,.5);
+  transition:border-color .2s,box-shadow .2s,background .2s,transform .12s}
+.b-btn2:hover{border-color:#0288D1;background:#F7FCFF;transform:translateY(-1px);
+  box-shadow:inset 0 1px 0 #fff,0 2px 3px rgba(2,60,90,.07),0 11px 20px -10px rgba(2,96,150,.6)}
+.b-btn2:active{transform:translateY(0);background:#EDF7FD;box-shadow:inset 0 2px 4px rgba(2,60,90,.12)}
+.b-btn2:focus-visible{outline:2px solid #0288D1;outline-offset:3px}
+.b-btn3{display:inline-flex;align-items:center;gap:7px;padding:12px 14px;border-radius:8px;
+  font-size:15px;font-weight:600;color:#0B5F86;background:transparent;border:0;cursor:pointer;transition:background .15s}
+.b-btn3:hover{background:rgba(2,136,209,.08)}
+.b-btn3:focus-visible{outline:2px solid #0288D1;outline-offset:2px}
+.b-ico{width:42px;height:42px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;border:1px solid rgba(2,136,209,.28);
+  box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(2,60,90,.06),0 6px 14px -10px rgba(2,96,150,.55);color:#0277BD}
+.b-ico svg{width:22px;height:22px}
+
+/* ============================================================
+   KIERUNEK C — GRAFIT
+   Grafit nosi akcje, zielen zostaje akcentem (ikony, stany).
+   Zero gradientu, zero cienia. Promien 4px. Najbardziej surowy.
+   ============================================================ */
+.c-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:4px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#fff;border:0;cursor:pointer;background:#0F172A;
+  box-shadow:inset 0 -2px 0 rgba(76,175,80,0);
+  transition:background .18s ease,box-shadow .18s ease,transform .1s}
+.c-btn:hover{background:#1B2A45;box-shadow:inset 0 -2px 0 #4CAF50}
+.c-btn:active{transform:translateY(1px);background:#0B1220;box-shadow:inset 0 -2px 0 #3E9E43}
+.c-btn:focus-visible{outline:2px solid #4CAF50;outline-offset:3px}
+.c-btn[disabled]{background:#E2E8F0;color:#94A3B8;box-shadow:none;cursor:not-allowed;transform:none}
+.c-btn2{display:inline-flex;align-items:center;gap:9px;padding:12px 21px;border-radius:4px;
+  font-size:15px;font-weight:600;line-height:1.2;color:#0F172A;background:transparent;
+  border:1px solid #94A3B8;cursor:pointer;transition:border-color .18s,box-shadow .18s,color .18s,transform .1s}
+.c-btn2:hover{border-color:#0F172A;box-shadow:inset 0 -2px 0 #4CAF50}
+.c-btn2:active{transform:translateY(1px);background:#F1F5F9}
+.c-btn2:focus-visible{outline:2px solid #4CAF50;outline-offset:3px}
+.c-btn3{display:inline-flex;align-items:center;gap:7px;padding:13px 10px;border-radius:4px;
+  font-size:15px;font-weight:600;color:#0F172A;background:transparent;border:0;cursor:pointer;
+  box-shadow:inset 0 -1px 0 rgba(15,23,42,.25);transition:box-shadow .18s,color .18s}
+.c-btn3:hover{box-shadow:inset 0 -2px 0 #4CAF50}
+.c-btn3:focus-visible{outline:2px solid #4CAF50;outline-offset:2px}
+.c-ico{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;color:#0F172A}
+.c-ico svg{width:24px;height:24px}
+
+/* ikony na ciemnym tle */
+.dark .a-ico{background:#121E35;border-color:rgba(255,255,255,.12);color:#81C784;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 4px 10px -8px #000}
+.dark .b-ico{background:#121E35;border-color:rgba(79,195,247,.3);color:#4FC3F7;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.dark .c-ico{color:#E2E8F0}
+.dark h2,.dark .tag{color:#E2E8F0}
+.dark .note{color:#94A3B8}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="tag">NET4ZERO — materiał wewnętrzny, strona nieindeksowana</p>
+  <h1 style="margin-top:10px">Przyciski i ikony — trzy kierunki do wyboru</h1>
+  <p class="lead" style="margin-top:12px">
+    Ta sama paleta marki (#4CAF50 / #03A9F4 / #0F172A), trzy różne sposoby jej podania.
+    Najedź kursorem i kliknij każdy przycisk — różnica siedzi w stanach, nie na zrzucie.
+    Przejdź też Tabem, żeby zobaczyć obwódkę focus.
+    Po wyborze jeden kierunek wchodzi na wszystkie strony serwisu.
+  </p>
+
+  <!-- ===================== BEFORE ===================== -->
+  <div class="panel">
+    <span class="tag">Stan obecny</span>
+    <h2 style="margin-top:6px">Dzis</h2>
+    <div class="row">
+      <a class="old-primary gradient-n4z" href="#">Wydzierżaw nam teren &rarr;</a>
+      <a class="old-secondary" href="#">Zainwestuj w sieć RVM</a>
+      <span class="old-orb">1</span>
+      <span class="old-stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 9-4-.8-7-4.5-7-9V6l7-3z"/><path d="m9 11.5 2 2 4-4"/></svg>
+      </span>
+    </div>
+    <p class="note">
+      <b>Co daje efekt kreskówki:</b> jasny gradient zieleń&rarr;błękit na dużej powierzchni,
+      promień 8&nbsp;px przy wysokości 56&nbsp;px, cień rozmyty we wszystkie strony (brak kierunku światła),
+      hover = <code>opacity .9</code> (przycisk po prostu blednie), brak stanu <i>active</i> i brak widocznego focusu.
+      Ikony: metaliczne monety z chromowym pierścieniem i animowanym przebłyskiem oraz wypełnione kolorem bąbelki.
+    </p>
+  </div>
+
+  <!-- ===================== A ===================== -->
+  <div class="panel">
+    <span class="tag">Kierunek A</span>
+    <h2 style="margin-top:6px">Głębia</h2>
+    <p class="note" style="margin-top:8px">
+      Lita, ciemniejsza zieleń marki zamiast tęczowego gradientu. Światło pada z góry:
+      jasna krawędź u góry, ciemna u dołu, cień wąski i przesunięty w dół.
+      Hover podnosi o 1&nbsp;px i wydłuża cień, kliknięcie wciska przycisk w tło (cień wewnętrzny).
+      Promień 6&nbsp;px. Najbliżej tego, jak wygląda sprzęt, a nie infografika.
+    </p>
+    <div class="row">
+      <button class="a-btn">Wydzierżaw nam teren
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12 6 6 6-6 6"/></svg>
+      </button>
+      <button class="a-btn2">Zainwestuj w sieć RVM</button>
+      <button class="a-btn3">Zobacz FAQ</button>
+      <button class="a-btn" disabled>Wysłano</button>
+    </div>
+    <div class="iconrow">
+      <span class="iconcell"><span class="a-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.1c0 4.3-2.9 7.8-7 8.7-4.1-.9-7-4.4-7-8.7V6l7-2.8Z"/><path d="m9.2 11.6 2 2 3.7-3.9"/></svg>
+      </span>bezpieczeństwo</span>
+      <span class="iconcell"><span class="a-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.4c0 5.1-7.5 10.6-7.5 10.6S4.5 15.5 4.5 10.4a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10.2" r="2.6"/></svg>
+      </span>lokalizacja</span>
+      <span class="iconcell"><span class="a-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 12a7.4 7.4 0 0 1 12.6-5.2l2.3 2.2"/><path d="M19.5 4.3v4.7h-4.7"/><path d="M19.4 12a7.4 7.4 0 0 1-12.6 5.2L4.5 15"/><path d="M4.5 19.7V15h4.7"/></svg>
+      </span>obieg</span>
+      <span class="iconcell"><span class="a-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5h12v9H3z"/><path d="M15 10.5h3.4l2.6 3v3H15z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+      </span>logistyka</span>
+    </div>
+  </div>
+
+  <!-- ===================== B ===================== -->
+  <div class="panel">
+    <span class="tag">Kierunek B</span>
+    <h2 style="margin-top:6px">Światło</h2>
+    <p class="note" style="margin-top:8px">
+      Gradient marki zostaje, ale przygaszony (#43A047&nbsp;&rarr;&nbsp;#0288D1 zamiast jaskrawego)
+      i uporządkowany: cienka jasna linia u góry, twarda ciemna krawędź u dołu,
+      cień tylko w dół i tylko pod przyciskiem. Hover nie gasi — rozsuwa cień i delikatnie rozjaśnia.
+      Promień 8&nbsp;px. Kompromis: rozpoznawalność marki zostaje nietknięta.
+    </p>
+    <div class="row">
+      <button class="b-btn">Wydzierżaw nam teren
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12 6 6 6-6 6"/></svg>
+      </button>
+      <button class="b-btn2">Zainwestuj w sieć RVM</button>
+      <button class="b-btn3">Zobacz FAQ</button>
+      <button class="b-btn" disabled>Wysłano</button>
+    </div>
+    <div class="iconrow">
+      <span class="iconcell"><span class="b-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.1c0 4.3-2.9 7.8-7 8.7-4.1-.9-7-4.4-7-8.7V6l7-2.8Z"/><path d="m9.2 11.6 2 2 3.7-3.9"/></svg>
+      </span>bezpieczeństwo</span>
+      <span class="iconcell"><span class="b-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.4c0 5.1-7.5 10.6-7.5 10.6S4.5 15.5 4.5 10.4a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10.2" r="2.6"/></svg>
+      </span>lokalizacja</span>
+      <span class="iconcell"><span class="b-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 12a7.4 7.4 0 0 1 12.6-5.2l2.3 2.2"/><path d="M19.5 4.3v4.7h-4.7"/><path d="M19.4 12a7.4 7.4 0 0 1-12.6 5.2L4.5 15"/><path d="M4.5 19.7V15h4.7"/></svg>
+      </span>obieg</span>
+      <span class="iconcell"><span class="b-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5h12v9H3z"/><path d="M15 10.5h3.4l2.6 3v3H15z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+      </span>logistyka</span>
+    </div>
+  </div>
+
+  <!-- ===================== C ===================== -->
+  <div class="panel">
+    <span class="tag">Kierunek C</span>
+    <h2 style="margin-top:6px">Grafit</h2>
+    <p class="note" style="margin-top:8px">
+      Akcje nosi grafit marki (#0F172A), a zieleń wraca do roli akcentu:
+      podkreślenie na hover, obwódka focus, kolor ikon. Zero gradientu, zero cienia, promień 4&nbsp;px.
+      Kontrast bierze się z ciężaru plamy, nie z jasności. Najdalej od kreskówki — i najdalej od dzisiejszej strony.
+    </p>
+    <div class="row">
+      <button class="c-btn">Wydzierżaw nam teren
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12 6 6 6-6 6"/></svg>
+      </button>
+      <button class="c-btn2">Zainwestuj w sieć RVM</button>
+      <button class="c-btn3">Zobacz FAQ</button>
+      <button class="c-btn" disabled>Wysłano</button>
+    </div>
+    <div class="iconrow">
+      <span class="iconcell"><span class="c-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.1c0 4.3-2.9 7.8-7 8.7-4.1-.9-7-4.4-7-8.7V6l7-2.8Z"/><path d="m9.2 11.6 2 2 3.7-3.9"/></svg>
+      </span>bezpieczeństwo</span>
+      <span class="iconcell"><span class="c-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.4c0 5.1-7.5 10.6-7.5 10.6S4.5 15.5 4.5 10.4a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10.2" r="2.6"/></svg>
+      </span>lokalizacja</span>
+      <span class="iconcell"><span class="c-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 12a7.4 7.4 0 0 1 12.6-5.2l2.3 2.2"/><path d="M19.5 4.3v4.7h-4.7"/><path d="M19.4 12a7.4 7.4 0 0 1-12.6 5.2L4.5 15"/><path d="M4.5 19.7V15h4.7"/></svg>
+      </span>obieg</span>
+      <span class="iconcell"><span class="c-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5h12v9H3z"/><path d="M15 10.5h3.4l2.6 3v3H15z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+      </span>logistyka</span>
+    </div>
+  </div>
+
+  <!-- ===================== NA CIEMNYM TLE ===================== -->
+  <div class="panel dark">
+    <span class="tag">Kontrola</span>
+    <h2 style="margin-top:6px">Te same przyciski na ciemnej sekcji (jak karta „Chcę zainwestować”)</h2>
+    <div class="row">
+      <button class="a-btn">A — Głębia</button>
+      <button class="b-btn">B — Światło</button>
+      <button class="c-btn" style="background:#fff;color:#0F172A">C — Grafit</button>
+    </div>
+    <div class="iconrow">
+      <span class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 6v5.1c0 4.3-2.9 7.8-7 8.7-4.1-.9-7-4.4-7-8.7V6l7-2.8Z"/><path d="m9.2 11.6 2 2 3.7-3.9"/></svg></span>
+      <span class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.4c0 5.1-7.5 10.6-7.5 10.6S4.5 15.5 4.5 10.4a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10.2" r="2.6"/></svg></span>
+      <span class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 12a7.4 7.4 0 0 1 12.6-5.2l2.3 2.2"/><path d="M19.5 4.3v4.7h-4.7"/><path d="M19.4 12a7.4 7.4 0 0 1-12.6 5.2L4.5 15"/><path d="M4.5 19.7V15h4.7"/></svg></span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <span class="tag">Wspólne dla każdego kierunku</span>
+    <h2 style="margin-top:6px">Co wchodzi niezależnie od wyboru</h2>
+    <p class="note" style="margin-top:8px">
+      Jedna siatka ikon 24&times;24, jedna grubość obrysu, zaokrąglone zakończenia, zero wypełnień.
+      Widoczny stan <i>focus-visible</i> na każdym przycisku (dziś go nie ma — to bariera dostępności).
+      Osobny stan <i>active</i> i <i>disabled</i>. Ikony jako inline SVG w pliku, bez żadnego zapytania do obcego hosta.
+      Emoji w roli ikon (&#128222; &#128196; &#128233;) zastąpione obrysem; strzałki &rarr; w tekstach linków zostają bez zmian.
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
