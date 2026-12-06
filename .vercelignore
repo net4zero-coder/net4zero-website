@@ -18,3 +18,7 @@ dns_backup_godaddy_2026-05-04.md
 # Node
 node_modules/
 package-lock.json
+
+# Dokumentacja robocza i skrypty — nie deployujemy
+docs/
+scripts/

@@ -1,0 +1,10 @@
+# Adresy zmienione w etapie SEO P0 — do zgłoszenia przez IndexNow
+# PO wdrożeniu na produkcję: node scripts/indexnow.mjs
+# Jedna ścieżka na linię, # to komentarz.
+/
+/wiedza
+/cbdok-centralna-baza-danych-opakowan
+/maszyny-rvm-minimalne-standardy
+/slownik/rvm
+/dla-spoldzielni
+/recyklomat-spoldzielnia-ipz
