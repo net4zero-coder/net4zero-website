@@ -123,37 +123,68 @@
 
   <!-- Schema.org FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Czy wdrożenie wymaga CAPEX z budżetu lokalizacji?",
-        "acceptedAnswer": {"@type":"Answer","text":"Nie. Lokalizacja (spółdzielnia, gmina, ZGL) wydzierżawia NET4ZERO od 5 do 30 m² i pobiera czynsz dzierżawny od 300 zł netto miesięcznie. Nie kupuje maszyny, nie finansuje, nie serwisuje."}
-      },
-      {
-        "@type": "Question",
-        "name": "Czy musimy się rejestrować w BDO?",
-        "acceptedAnswer": {"@type":"Answer","text":"Nie. Zwolnienie ustawowe wynika z art. 45 ust. 1 pkt 1 i 13 ustawy o odpadach, pod warunkiem że punkt ma umowę z operatorem systemu kaucyjnego. Tę umowę zapewnia NET4ZERO."}
-      },
-      {
-        "@type": "Question",
-        "name": "Czy zarabiam na zwracanych kaucjach (jako inwestor)?",
-        "acceptedAnswer": {"@type":"Answer","text":"Nie. Kaucja jest neutralna finansowo - wartość wpłacona przez konsumenta wraca do niego 1:1 przy zwrocie opakowania. Saldo systemowe rozlicza operator. Inwestor zarabia z trzech innych źródeł: handling fee od operatora, powierzchnia reklamowa, programy promocyjne marek napojów."}
-      },
-      {
-        "@type": "Question",
-        "name": "Jaki jest pakiet wejściowy dla inwestora?",
-        "acceptedAnswer": {"@type":"Answer","text":"Pakiet Operator - 10 maszyn pod klucz. NET4ZERO obsługuje 8 obszarów wdrożenia: dobór urządzenia, leasing, integracja z operatorem kaucji, płatności, rozliczenia, serwis, branding, pozyskanie lokalizacji."}
-      },
-      {
-        "@type": "Question",
-        "name": "Jak długo trwa wdrożenie?",
-        "acceptedAnswer": {"@type":"Answer","text":"Około 8 tygodni od podpisu umowy: tydzień 1 - konsultacja i audyt, 2-3 - umowa ramowa, 3-6 - finansowanie i zamówienie, 6-8 - montaż i testy, 8 - uruchomienie."}
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czym jest recyklomat na osiedlu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To automat do zwrotu butelek i puszek z kaucją, ustawiony w publicznym punkcie zbiórki blisko domu, a nie w hali sklepu. Oddajesz opakowanie ze znakiem kaucji i od razu odzyskujesz pieniądze — bez paragonu i bez kolejki do kasy."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy kaucję odzyskam pod blokiem tak samo jak w sklepie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Kwota kaucji jest ustawowa i nie zależy od tego, gdzie oddajesz opakowanie: 50 gr za butelkę PET do 3 l i za puszkę do 1 l, 1 zł za szklaną butelkę wielokrotnego użytku do 1,5 l. Różnica jest w drodze, jaką musisz przejść."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co mogę oddać w recyklomacie na osiedlu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Opakowania ze znakiem kaucji: butelki PET, puszki metalowe i szklane butelki wielokrotnego użytku. Etykieta ze znakiem kaucji i kod kreskowy muszą być czytelne — bez nich automat nie rozpozna opakowania."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy butelkę trzeba zgnieść przed oddaniem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Zgniecionego opakowania automat najczęściej nie przyjmie, bo nie odczyta kodu. Puszek nie zgniatamy w ogóle, a zgniecioną butelkę PET trzeba wyprostować, zanim trafi do urządzenia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak doprowadzić do postawienia recyklomatu na moim osiedlu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Decyzję o udostępnieniu terenu podejmuje spółdzielnia albo zarządca nieruchomości. Przygotowaliśmy wzór pisma, które możesz złożyć w administracji — razem z wyjaśnieniem, co dla zarządcy oznacza taki punkt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy musimy się rejestrować w BDO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Zwolnienie ustawowe wynika z art. 45 ust. 1 pkt 1 i 13 ustawy o odpadach, pod warunkiem że punkt ma umowę z operatorem systemu kaucyjnego. Tę umowę zapewnia NET4ZERO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy zarabiam na zwracanych kaucjach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Kaucja jest neutralna — wartość, którą wpłaca konsument przy zakupie napoju, wraca do niego przy zwrocie opakowania. Saldo i nieodebrane kaucje rozlicza operator systemu, nie prowadzący punktu. Przychód inwestora pochodzi z handling fee od operatora, powierzchni reklamowej i ewentualnych programów marek napojów."
+      }
+    }
+  ]
+}
   </script>
 
   <!-- Performance: preload critical font + dns-prefetch -->
@@ -443,6 +474,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#lokalizacja" class="nav-link hover:text-n4z-green">Mam lokalizację</a>
       <a href="#inwestor" class="nav-link hover:text-n4z-green">Chcę zainwestować</a>
       <a href="#wdrozenie" class="nav-link hover:text-n4z-green">Wdrożenie</a>
+      <a href="/punkt-pod-klucz" class="nav-link hover:text-n4z-green">Dla inwestora</a>
       <a href="#faq" class="nav-link hover:text-n4z-green">FAQ</a>
       <a href="/wiedza" class="nav-link hover:text-n4z-green">Wiedza</a>
       <a href="/targi" class="nav-link hover:text-n4z-green" title="Relacja: NET4ZERO na Recycling Tech 2026">Wydarzenia</a>
@@ -485,7 +517,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="max-w-6xl mx-auto relative">
     <p class="text-n4z-green font-semibold text-sm uppercase tracking-widest text-center reveal">System kaucyjny od 1 października 2025</p>
     <h1 class="text-5xl sm:text-7xl font-black mt-6 leading-[1.05] text-center max-w-5xl mx-auto reveal"><span class="gradient-text">Kaucja pod blokiem.</span><br><span class="text-slate-800">Recyklomat na osiedlu.</span></h1>
-    <p class="text-xl text-slate-700 mt-8 leading-relaxed max-w-3xl mx-auto text-center reveal">Osiedlowa sieć publicznych punktów zwrotu butelek i puszek. Wdrażamy, integrujemy, obsługujemy. Bez Twojego CAPEX-u — albo z Twoim, jeśli inwestujesz.</p>
+    <p class="text-xl text-slate-700 mt-8 leading-relaxed max-w-3xl mx-auto text-center reveal"><strong>Kaucja pod blokiem</strong> to nasz model: <strong>recyklomat na osiedlu</strong>, a nie wyprawa do marketu. Budujemy osiedlową sieć publicznych punktów zbiórki butelek i puszek — dla <a href="/dla-mieszkancow" class="underline decoration-n4z-green/40 hover:decoration-n4z-green">mieszkańców</a>, którzy chcą oddać opakowania blisko domu, dla <a href="/dla-spoldzielni" class="underline decoration-n4z-green/40 hover:decoration-n4z-green">spółdzielni i zarządców</a>, którzy udostępniają teren, i dla <a href="/punkt-pod-klucz" class="underline decoration-n4z-green/40 hover:decoration-n4z-green">inwestorów</a>, którzy stawiają własny punkt.</p>
 
     <div class="mt-14 grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
       <a href="#lokalizacja" class="group lift bg-white rounded-2xl p-8 border-2 border-transparent hover:border-n4z-green reveal">
@@ -770,6 +802,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="text-n4z-green font-semibold text-sm uppercase tracking-widest mb-3">Ścieżka B · Chcę zainwestować</p>
       <h2 class="text-4xl sm:text-5xl font-bold">Pakiet Operator: 10 maszyn pod klucz.</h2>
       <p class="text-lg text-slate-600 mt-4 max-w-3xl mx-auto">Kupujesz urządzenia (gotówka lub leasing), zostajesz właścicielem infrastruktury. My integrujemy 8 obszarów wdrożenia.</p>
+      <p class="mt-5"><a href="/punkt-pod-klucz" class="text-n4z-green font-semibold underline decoration-n4z-green/40 hover:decoration-n4z-green">Zobacz, co zawiera punkt zbiórki pod klucz →</a></p>
     </div>
 
     <!-- 8 OBSZARÓW -->
@@ -972,6 +1005,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="text-center mb-12">
       <p class="text-n4z-green font-semibold text-sm uppercase tracking-widest mb-3">FAQ</p>
       <h2 class="text-4xl sm:text-5xl font-bold">Najczęstsze pytania.</h2>
+    </div>
+
+    <div class="mb-12">
+      <h3 class="text-2xl font-bold mb-6 flex items-center gap-3"><span class="orb w-10 h-10 rounded-lg text-lg"><span>M</span></span> Recyklomat na osiedlu — pytania mieszkańców</h3>
+      <div class="space-y-3">
+        <details class="bg-n4z-cream rounded-2xl p-6">
+          <summary class="flex justify-between items-center font-semibold">Czym jest recyklomat na osiedlu? <span class="chev text-n4z-green">▼</span></summary>
+          <p class="mt-4 text-slate-700">To automat do zwrotu butelek i puszek z kaucją, ustawiony w publicznym punkcie zbiórki blisko domu, a nie w hali sklepu. Oddajesz opakowanie ze znakiem kaucji i od razu odzyskujesz pieniądze — bez paragonu i bez kolejki do kasy.</p>
+        </details>
+        <details class="bg-n4z-cream rounded-2xl p-6">
+          <summary class="flex justify-between items-center font-semibold">Czy kaucję odzyskam pod blokiem tak samo jak w sklepie? <span class="chev text-n4z-green">▼</span></summary>
+          <p class="mt-4 text-slate-700">Tak. Kwota kaucji jest ustawowa i nie zależy od tego, gdzie oddajesz opakowanie: 50 gr za butelkę PET do 3 l i za puszkę do 1 l, 1 zł za szklaną butelkę wielokrotnego użytku do 1,5 l. Różnica jest w drodze, jaką musisz przejść. <a href="/slownik/kaucja" class="text-n4z-green underline">Kaucja — definicja i stawki</a>.</p>
+        </details>
+        <details class="bg-n4z-cream rounded-2xl p-6">
+          <summary class="flex justify-between items-center font-semibold">Co mogę oddać w recyklomacie na osiedlu? <span class="chev text-n4z-green">▼</span></summary>
+          <p class="mt-4 text-slate-700">Opakowania ze znakiem kaucji: butelki PET, puszki metalowe i szklane butelki wielokrotnego użytku. Etykieta ze znakiem kaucji i kod kreskowy muszą być czytelne — bez nich automat nie rozpozna opakowania. <a href="/slownik/opakowanie-kaucyjne" class="text-n4z-green underline">Znak kaucji — jakie opakowania są kaucyjne</a>.</p>
+        </details>
+        <details class="bg-n4z-cream rounded-2xl p-6">
+          <summary class="flex justify-between items-center font-semibold">Czy butelkę trzeba zgnieść przed oddaniem? <span class="chev text-n4z-green">▼</span></summary>
+          <p class="mt-4 text-slate-700">Nie. Zgniecionego opakowania automat najczęściej nie przyjmie, bo nie odczyta kodu. Puszek nie zgniatamy w ogóle, a zgniecioną butelkę PET trzeba wyprostować, zanim trafi do urządzenia. <a href="/czy-mozna-zgniatac-butelki" class="text-n4z-green underline">Czy można zgniatać butelki z kaucją</a>.</p>
+        </details>
+        <details class="bg-n4z-cream rounded-2xl p-6">
+          <summary class="flex justify-between items-center font-semibold">Jak doprowadzić do postawienia recyklomatu na moim osiedlu? <span class="chev text-n4z-green">▼</span></summary>
+          <p class="mt-4 text-slate-700">Decyzję o udostępnieniu terenu podejmuje spółdzielnia albo zarządca nieruchomości. Przygotowaliśmy wzór pisma, które możesz złożyć w administracji — razem z wyjaśnieniem, co dla zarządcy oznacza taki punkt. <a href="/dla-mieszkancow" class="text-n4z-green underline">Wzór pisma do spółdzielni</a>.</p>
+        </details>
+      </div>
     </div>
 
     <div class="mb-12">
