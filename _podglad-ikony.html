@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NET4ZERO — propozycja ikon (podgląd roboczy)</title>
+<style>
+:root{
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");
+}
+*{box-sizing:border-box}
+body{margin:0;padding:40px 32px 80px;background:#F7F8F8;color:#17242A;
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif}
+h1{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
+.lead{max-width:780px;color:#44555E;margin:0 0 10px}
+.legenda{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0 8px;font-size:12px;color:#5D6D75}
+.legenda b{font-weight:600}
+h2{font-size:18px;letter-spacing:-.01em;margin:40px 0 2px;padding-top:28px;border-top:1px solid rgba(15,23,42,.10)}
+.pod{margin:0 0 20px;color:#6B7A82;font-size:13px}
+.siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:18px}
+.kafel{background:#fff;border:1px solid rgba(15,23,42,.09);border-radius:10px;padding:16px 14px 14px;
+  box-shadow:0 .5px .6px -.4px rgba(12,30,16,.18),0 2px 2.4px -.9px rgba(12,30,16,.14),0 5px 6px -1.4px rgba(12,30,16,.10)}
+.duzy{display:flex;justify-content:center;margin-bottom:12px}
+.maly{display:flex;align-items:center;gap:10px;margin-bottom:12px;
+  padding-bottom:12px;border-bottom:1px dashed rgba(15,23,42,.12)}
+.px{font-size:11px;color:#8A979D;letter-spacing:.02em;line-height:1.3}
+.plytka{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#FFFFFF 0%,#F1F4F5 100%);border-radius:10px;overflow:hidden;padding:3px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(15,23,42,.10),
+    0 .5px .6px -.4px rgba(12,30,16,.26),0 1.6px 1.9px -.8px rgba(12,30,16,.22),
+    0 4px 4.6px -1.2px rgba(12,30,16,.17),0 9px 10px -1.7px rgba(12,30,16,.11)}
+.plytka::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:var(--grain);background-size:140px 140px;opacity:.16;mix-blend-mode:overlay}
+.plytka-l{border-radius:14px;padding:8px}
+.plytka img{display:block;mix-blend-mode:multiply}
+.pusty{display:inline-block;border-radius:8px;background:repeating-linear-gradient(45deg,#EDF0F1 0 6px,#E3E8EA 6px 12px)}
+.etykieta{margin:0 0 4px;font-weight:600;font-size:13.5px;line-height:1.35}
+.opis{margin:0 0 8px;font-size:12px;line-height:1.45;color:#5D6D75}
+.status{margin:0;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.nota{margin-top:48px;padding:22px 24px;background:#fff;border:1px solid rgba(15,23,42,.09);border-radius:10px;max-width:880px}
+.nota h3{margin:0 0 10px;font-size:15px}
+.nota h3+ul{margin-bottom:0}
+.nota ul{margin:0;padding-left:20px}
+.nota li{margin-bottom:7px;font-size:13.5px;color:#44555E;line-height:1.5}
+.cyfry{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.orbm{position:relative;width:48px;height:48px;display:inline-flex;align-items:center;justify-content:center;
+  border-radius:9px;font-weight:700;font-size:17px;color:#1B2B33;
+  background:linear-gradient(180deg,#F6F8F9 0%,#E6EBEE 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(15,23,42,.10),
+    inset 0 0 0 1px rgba(15,23,42,.13),0 .5px .6px -.4px rgba(12,30,16,.26),
+    0 1.6px 1.9px -.8px rgba(12,30,16,.22),0 4px 4.6px -1.2px rgba(12,30,16,.17),
+    0 9px 10px -1.7px rgba(12,30,16,.11)}
+.orbm::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:var(--grain);background-size:140px 140px;opacity:.18;mix-blend-mode:overlay}
+</style>
+</head>
+<body>
+<h1>Propozycja ikon — do zatwierdzenia</h1>
+<p class="lead">Każdy kafel ma dwa widoki: render w powiększeniu i ten sam plik w rozmiarze, w jakim realnie siedzi
+na stronie. To jest test prawdy — jeśli przy 44 px robi się szara plama, temat wypada i szukam innego.
+Płytka pod ikoną to ten sam materiał, co przyciski w kierunku D.</p>
+<p class="legenda">
+  <span><b style="color:#2C6034">GOTOWE</b> — plik można brać</span>
+  <span><b style="color:#8A6A1F">DO RETUSZU / CZEKA NA ZNAK</b> — nie wejdzie w tej postaci</span>
+  <span><b style="color:#8A3030">BRAK PLIKU</b> — potrzebuję materiału od Ciebie</span>
+</p>
+  <section>
+    <h2>Trzy konkretne fakty</h2>
+    <p class="pod">stat-card — ikona 56 px</p>
+    <div class="siatka">
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/zegar.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/zegar.webp" alt="" width="56" height="56"></span><span class="px">56 px — tak jak na stronie</span></div>
+        <p class="etykieta">8 tygodni</p>
+        <p class="opis">stalowy zegar, tarcza bez cyfr</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/sejf.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/sejf.webp" alt="" width="56" height="56"></span><span class="px">56 px — tak jak na stronie</span></div>
+        <p class="etykieta">0 zł CAPEX dla lokalizacji</p>
+        <p class="opis">zamknięty sejf — pieniądze zostają na miejscu</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/narzedzie.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/narzedzie.webp" alt="" width="56" height="56"></span><span class="px">56 px — tak jak na stronie</span></div>
+        <p class="etykieta">8 obszarów pod jedną umową</p>
+        <p class="opis">multitool: jedna rączka, wiele funkcji. Przy 56 px na granicy czytelności</p>
+        <p class="status" style="color:#8A6A1F">do oceny</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Osiem obszarów pod jedną umową</h2>
+    <p class="pod">area-icon — ikona 44 px</p>
+    <div class="siatka">
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/szafa.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/szafa.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Dobór i zakup urządzenia</p>
+        <p class="opis">szafa stalowa z okrągłym otworem — bez marki, bez cudzego urządzenia</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/klucz-dokument.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/klucz-dokument.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Koordynacja leasingu</p>
+        <p class="opis">klucz na pliku pustych dokumentów</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/zlacza.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/zlacza.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Integracja z operatorem</p>
+        <p class="opis">dwa złącza przemysłowe wpinane w siebie</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/karta.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/karta.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Wypłaty bezgotówkowe kaucji</p>
+        <p class="opis">neutralna karta zbliżeniowa — czeka na decyzję o Visa/Mastercard</p>
+        <p class="status" style="color:#8A6A1F">czeka na znak</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><span class="pusty" style="width:124px;height:124px"></span></span></div>
+        <div class="maly"><span class="plytka"><span class="pusty" style="width:44px;height:44px"></span></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Konto techniczne i rozliczeniowe</p>
+        <p class="opis">tu ma być znak EDRS — potrzebuję pliku od Ciebie</p>
+        <p class="status" style="color:#8A3030">brak pliku</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/klucz-francuski.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/klucz-francuski.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Serwis, ubezpieczenie, logistyka</p>
+        <p class="opis">klucz nastawny; generator wytłoczył drobny napis na trzonie</p>
+        <p class="status" style="color:#8A6A1F">do retuszu</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/panel.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/panel.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Branding i powierzchnia reklamowa</p>
+        <p class="opis">pusty panel reklamowy w stalowej ramie</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/reper.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/reper.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Pozyskanie lokalizacji</p>
+        <p class="opis">mosiężny reper geodezyjny w betonie — zamiast kluczyka</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Karuzela partnerów</h2>
+    <p class="pod">eco-icon — ikona 44 px, dziewięć plakietek</p>
+    <div class="siatka">
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/szafa.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/szafa.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Producenci RVM</p>
+        <p class="opis">ta sama szafa, co wyżej</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/monety.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/monety.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Partnerzy finansujący</p>
+        <p class="opis">monety zamiast banknotów — banknoty wychodziły z nadrukami obcych walut</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/puszka-butelka.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/puszka-butelka.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Operatorzy kaucyjni</p>
+        <p class="opis">puszka i butelka; miejsce na oficjalny znaczek kaucji</p>
+        <p class="status" style="color:#8A6A1F">czeka na znak</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/karta.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/karta.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Dostawcy płatności bezgotówkowych</p>
+        <p class="opis">ta sama karta; czeka na Visa/Mastercard albo Twoją zgodę na wersję neutralną</p>
+        <p class="status" style="color:#8A6A1F">czeka na znak</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/karton.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/karton.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Operatorzy logistyczni</p>
+        <p class="opis">karton na palecie</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/ksiegowosc.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/ksiegowosc.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Księgowość i back office</p>
+        <p class="opis">segregatory i kalkulator</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/tarcza.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/tarcza.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Niezawodny serwis all-risk</p>
+        <p class="opis">stalowa tarcza — wprost z Twojej referencji</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/panel.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/panel.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Branding i sieci reklamowe</p>
+        <p class="opis">ten sam panel</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/dokumenty.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/dokumenty.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Negocjacje i zgody</p>
+        <p class="opis">plik pustych kartek spięty stalowym klipsem</p>
+        <p class="status" style="color:#2C6034">gotowe</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Zapas</h2>
+    <p class="pod">wygenerowane, na razie nieprzypisane</p>
+    <div class="siatka">
+      <div class="kafel">
+        <div class="duzy"><span class="plytka plytka-l"><img src="_podglad-assets/ikony/worek-klodka.webp" alt="" width="124" height="124"></span></div>
+        <div class="maly"><span class="plytka"><img src="_podglad-assets/ikony/worek-klodka.webp" alt="" width="44" height="44"></span><span class="px">44 px — tak jak na stronie</span></div>
+        <p class="etykieta">Worek z kłódką</p>
+        <p class="opis">gdyby logistyka miała mówić o bezpiecznym transporcie, a nie o paczce</p>
+        <p class="status" style="color:#4A5A62">zapas</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Numerki 1–5 oraz A / B</h2>
+    <p class="pod">To nie są ikony, tylko cyfry i litery — dostają samą płytkę materiałową, bez nowej grafiki</p>
+    <div class="cyfry">
+      <span class="orbm">1</span><span class="orbm">2</span><span class="orbm">3</span>
+      <span class="orbm">4</span><span class="orbm">5</span>
+      <span class="orbm">A</span><span class="orbm">B</span>
+    </div>
+  </section>
+
+  <div class="nota">
+    <h3>Czego potrzebuję od Ciebie</h3>
+    <ul>
+      <li><strong>Znaczek kaucji</strong> — oficjalny plik. Do tego czasu w kafelku stoi puszka z butelką.</li>
+      <li><strong>Visa i Mastercard</strong> — albo zgoda, żeby została neutralna karta zbliżeniowa bez logotypów.
+          Materiały od operatora płatniczego są na Teamsach, ale wstawienie cudzych znaków towarowych na stronę to decyzja prawna, nie graficzna. Twoja.</li>
+      <li><strong>EDRS</strong> — znak w pliku wektorowym.</li>
+    </ul>
+    <h3 style="margin-top:20px">Uczciwie, co jest nie tak</h3>
+    <ul>
+      <li>Multitool przy 56 px jest na granicy. Jeśli uznasz, że za drobny — wymieniam na prostszy przedmiot.</li>
+      <li>Klucz nastawny ma wytłoczony przez generator drobny napis na trzonie. W tej postaci nie wejdzie do repozytorium.</li>
+      <li>Panel i szafa powtarzają się w dwóch miejscach. Można tak zostawić (spójność) albo dorobić warianty.</li>
+      <li>Wszystkie obrazki są generowane od zera. Żaden nie jest zdjęciem cudzego urządzenia.</li>
+      <li>Komplet 17 plików waży 55 kB i leży lokalnie — nic nie jest doczytywane z obcego serwera.</li>
+    </ul>
+    <h3 style="margin-top:20px">Poza zakresem tej roboty</h3>
+    <ul>
+      <li>Pakiet „Operator — 10 maszyn”: zmiana progu wejścia to decyzja handlowa, nie graficzna.
+          Zostawiam tekst nietknięty do Twojej rozmowy z dyrektorem sprzedaży.</li>
+    </ul>
+  </div>
+</body>
+</html>
