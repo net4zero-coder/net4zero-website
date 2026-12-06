@@ -29,3 +29,6 @@ dns_backup_*.md
 lead-magnets/*.py
 lead-magnets/*-source.docx
 lead-magnets/fonts/
+
+# Dokumenty wewnetrzne (zlecenia, raporty) — repozytorium jest publiczne
+docs/
