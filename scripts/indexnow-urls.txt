@@ -127,3 +127,7 @@
 # 07.12.2026 — druga partia tytulow i opisow pod zapytania z GSC (zgloszone, 200 OK)
 /slownik/opakowanie-kaucyjne
 /zwrot-kaucji-gotowka-karta
+
+# 07.12.2026 — rozdzielenie dwoch stron o RVM (zgloszone, 200 OK)
+/maszyny-rvm-minimalne-standardy
+/slownik/rvm
