@@ -115,3 +115,6 @@
 # 07.12.2026 — zasada 3.3, progi zbiorki 77%/90% ze zrodlem art. 21a (zgloszone, 200 OK)
 /slownik/recykling-osiedlowy
 /slownik/goz
+
+# 07.12.2026 — film na /punkt-pod-klucz plus VideoObject (zgloszone, 200 OK)
+/punkt-pod-klucz
