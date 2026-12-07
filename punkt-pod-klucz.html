@@ -221,15 +221,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2 id="film">Zobacz, jak to wygląda</h2>
 
     <figure class="my-8">
-      <video class="w-full rounded-xl shadow-lg" controls preload="metadata"
-             poster="/img/net4zero-kaucja-pod-blokiem-punkt-zbiorki.webp"
-             width="1920" height="1080">
-        <source src="/video/net4zero-punkt-pod-klucz.mp4" type="video/mp4">
-        Twoja przeglądarka nie odtworzy tego filmu.
-        <a href="/video/net4zero-punkt-pod-klucz.mp4">Pobierz plik (25 MB)</a>.
-      </video>
+      <div class="rounded-xl shadow-lg" style="position:relative;overflow:hidden;background:#0f172a;">
+        <video id="film-punkt" controls preload="metadata"
+               poster="/img/net4zero-kaucja-pod-blokiem-punkt-zbiorki.webp"
+               width="1920" height="1080"
+               style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;">
+          <source src="/video/net4zero-punkt-pod-klucz.mp4" type="video/mp4">
+          Twoja przeglądarka nie odtworzy tego filmu.
+          <a href="/video/net4zero-punkt-pod-klucz.mp4">Pobierz plik (25 MB)</a>.
+        </video>
+        <button type="button" id="film-punkt-start" aria-label="Odtwórz film o punkcie zbiórki, 4 minuty 22 sekundy"
+                style="position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;margin:0;padding:0;border:0;background:rgba(15,23,42,0.28);cursor:pointer;">
+          <span style="display:flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:9999px;background:rgba(255,255,255,0.94);box-shadow:0 10px 30px rgba(15,23,42,0.35);">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="#0f172a" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72L19 12z"></path></svg>
+          </span>
+        </button>
+      </div>
       <figcaption class="text-sm text-slate-500 mt-2">Film NET4ZERO o osiedlowym punkcie zbiórki w systemie kaucyjnym. Czas 4:22, z dźwiękiem.</figcaption>
     </figure>
+
+    <script>
+      (function () {
+        var film = document.getElementById('film-punkt');
+        var start = document.getElementById('film-punkt-start');
+        if (!film || !start) { return; }
+        start.addEventListener('click', function () { film.play(); });
+        film.addEventListener('play', function () { start.style.display = 'none'; });
+        film.addEventListener('ended', function () { start.style.display = 'flex'; });
+      })();
+    </script>
 
     <h2>Z czego składa się przychód i koszt punktu</h2>
 
