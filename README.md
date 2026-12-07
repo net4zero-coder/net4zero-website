@@ -150,3 +150,24 @@ Po założeniu kont wymienię w kodzie 4 placeholdery:
 1. Czy zwiększa profesjonalny wizerunek pod B2B (samorząd / inwestor)?
 2. Czy chroni anonimowość partnerów (producenci RVM, operatorzy, leasing)?
 3. Czy zwiększa szansę na wypełnienie jednego z dwóch formularzy?
+
+## IndexNow — zgłaszanie zmienionych adresów (SEO P0-B5)
+
+Bing, Yandex, Seznam i Naver przyjmują zgłoszenia przez IndexNow. Google go nie obsługuje —
+tam zgłaszamy przez Google Search Console („Sprawdzenie adresu URL" → „Poproś o zindeksowanie").
+
+- Klucz: `2435588422ab416080ad19a9e9b2c758`, plik `2435588422ab416080ad19a9e9b2c758.txt` w katalogu głównym
+  (musi być dostępny pod `https://www.net4zero.pl/2435588422ab416080ad19a9e9b2c758.txt`).
+- Lista adresów: `scripts/indexnow-urls.txt` (jedna ścieżka na linię).
+
+```bash
+node scripts/indexnow.mjs --dry-run      # podgląd, nic nie wysyła
+node scripts/indexnow.mjs                # wysyła listę z scripts/indexnow-urls.txt
+node scripts/indexnow.mjs /dla-spoldzielni /wiedza
+```
+
+**Uruchamiać dopiero PO wdrożeniu na produkcję.** Skrypt sam sprawdza, czy plik klucza
+odpowiada na produkcji, i odmawia wysyłki, jeśli nie. Zgłoszenie adresu, którego nie ma
+na produkcji, to zgłoszenie 404.
+
+Ten sam mechanizm trzeba dodać osobno w repozytorium edrs.io (osobny klucz i plik klucza).

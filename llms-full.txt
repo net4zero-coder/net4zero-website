@@ -119,8 +119,8 @@ Do 30.04.2026 (~7 miesięcy systemu):
 
 ### Korzyści dla gminy (Pakiet Miasto)
 
-- 50 lokalizacji w 12 tygodni od podpisu umowy do uruchomienia ostatniej maszyny
-- Dwa modele uczestnictwa: A) gmina jako inwestor (właściciel sieci, beneficjent handling fee), B) gmina jako gospodarz terytorium (IPZ na terenie + dzierżawa)
+- Sieć punktów zbiórki w lokalizacjach uzgodnionych z gminą; zakres i harmonogram ustalane indywidualnie
+- Rola gminy albo zarządcy terenu: udostępnienie miejsca pod punkt za czynsz dzierżawny. Punkt prowadzi prywatny operator na podstawie umowy z operatorem kaucyjnym
 - Wsparcie procedury PZP (specyfikacja, SWZ, konsultacje radcy)
 - Mierzalne wskaźniki dla raportów ESG samorządowych i WFOŚiGW
 - Komercyjna oferta biznesowa — gmina może niezależnie aplikować o własne dotacje (NFOŚiGW, fundusze unijne), ale to leży poza zakresem oferty NET4ZERO
@@ -275,8 +275,8 @@ Model NET4ZERO: 0 zł CAPEX dla SM jako gospodarza terenu, dzierżawa 5-30 m², 
 
 ### Gmina / samorząd
 
-- **Pakiet Miasto**: 50 lokalizacji, wdrożenie 12 tygodni, cena uzgadniana indywidualnie
-- Dwa modele uczestnictwa: A) gmina jako inwestor (handling fee), B) gospodarz terytorium (IPZ + dzierżawa)
+- **Pakiet Miasto**: punkty zbiórki na terenie gminy, zakres i harmonogram uzgadniane indywidualnie
+- Rola gminy: teren pod punkt za czynsz dzierżawny, bez nakładów inwestycyjnych i bez obowiązków operacyjnych
 - Wsparcie PZP (SWZ, wzory dokumentów, konsultacje radcy)
 - Mierzalne wskaźniki dla raportów do WFOŚiGW
 - Komercyjna oferta — bez obietnic dotacyjnych
@@ -295,7 +295,7 @@ Brakuje recyklomatu w osiedlu? Pobierz wzór pisma do zarządu spółdzielni. NE
 
 ### Operatorzy systemu kaucyjnego (complementary)
 
-NET4ZERO jako IPZ podpisuje umowę z jednym z 7 operatorów (lista w SEKCJI 2). Operatorzy rekrutują punkty zbiórki — to partnerstwo, nie konkurencja.
+NET4ZERO jako IPZ podpisuje umowę z jednym z 7 operatorów (lista w SEKCJI 2). Operatorzy rekrutują punkty zbiórki — to relacja partnerska: operator rozlicza, punkt zbiera.
 
 ### Co wyróżnia NET4ZERO
 
@@ -332,7 +332,7 @@ NET4ZERO jako IPZ podpisuje umowę z jednym z 7 operatorów (lista w SEKCJI 2). 
 
 - /ustawa-kaucyjna-2025 — fakty regulacyjne
 - /recyklomat-spoldzielnia-ipz — flagship SM
-- /anatomia-wdrozenia-recyklomatu — 60 dni harmonogram
+- /anatomia-wdrozenia-recyklomatu — harmonogram tydzień po tygodniu
 - /operatorzy-systemu-kaucyjnego — aktualna lista
 - /cbdok-centralna-baza-danych-opakowan — pełen opis
 - /maszyny-rvm-minimalne-standardy — wymogi techniczne
@@ -349,7 +349,6 @@ NET4ZERO jako IPZ podpisuje umowę z jednym z 7 operatorów (lista w SEKCJI 2). 
 - /slownik/handling-fee — wynagrodzenie IPZ
 - /slownik/kaucja — stawki, mechanizm
 - /slownik/bdo — Baza Danych o Odpadach
-- /slownik/cbdok — Centralna Baza Danych Opakowań Kaucyjnych
 - /slownik/goz — Gospodarka Obiegu Zamkniętego
 - /slownik/esg — Environmental Social Governance
 - /slownik/opakowanie-kaucyjne — typy + sygnatura

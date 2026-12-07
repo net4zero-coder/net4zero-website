@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Consent Mode v2 — defaults denied (Cookiebot zaktualizuje po zgodzie) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'functionality_storage': 'granted',
+      'personalization_storage': 'denied',
+      'security_storage': 'granted',
+      'wait_for_update': 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('set', 'url_passthrough', false);
+  </script>
+
+  <!-- Cookiebot CMP (NET4ZERO Production) — manual blocking mode (jawnie owijamy GTM/Clarity, Tailwind CDN nie jest blokowany) -->
+  <link rel="preconnect" href="https://consent.cookiebot.com" crossorigin>
+  <link rel="preload" href="https://consent.cookiebot.com/uc.js" as="script">
+  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="7d17a287-61b5-4e51-bdce-7c1308a665da" data-blockingmode="manual" type="text/javascript" async></script>
+
+  <!-- Google Tag Manager (NET4ZERO container) -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NWN45P2K');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (NET4ZERO Production - blokowane przez Cookiebot do zgody na statystyki) -->
+  <script type="text/plain" data-cookieconsent="statistics">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wljiauzpe7");
+  </script>
+
+  <!-- Search Console: zweryfikowano przez DNS, meta tag niepotrzebny -->
+
+  <title>Zarządzanie siecią punktów zbiórki — platforma EDRS</title>
+  <meta name="description" content="Jak NET4ZERO prowadzi sieć punktów zbiórki: telemetria urządzeń, planowanie odbiorów i rozliczenia z operatorem kaucyjnym na platformie EDRS, nagrodzonej w MobiScale Incubator.">
+  <meta name="keywords" content="zarządzanie siecią punktów zbiórki, platforma EDRS, rozliczenia z operatorem kaucyjnym, telemetria recyklomatu, monitoring punktu zbiórki">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="NET4ZERO Sp. z o.o.">
+  <link rel="canonical" href="https://www.net4zero.pl/zarzadzanie-siecia-punktow-zbiorki">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:url" content="https://www.net4zero.pl/zarzadzanie-siecia-punktow-zbiorki">
+  <meta property="og:title" content="Zarządzanie siecią punktów zbiórki — platforma EDRS">
+  <meta property="og:description" content="Telemetria urządzeń, planowanie odbiorów i rozliczenia z operatorem kaucyjnym w jednym panelu.">
+  <meta property="og:site_name" content="NET4ZERO">
+  <meta property="og:image" content="https://www.net4zero.pl/img/edrs-io-nagroda-mobiscale-2026.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zarządzanie siecią punktów zbiórki — platforma EDRS">
+  <meta name="twitter:description" content="Jak prowadzimy sieć punktów zbiórki: telemetria, odbiory i rozliczenia w jednym panelu.">
+  <meta name="twitter:image" content="https://www.net4zero.pl/img/edrs-io-nagroda-mobiscale-2026.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Zarządzanie siecią punktów zbiórki — jak to robimy na platformie EDRS",
+    "description": "Jak NET4ZERO prowadzi sieć punktów zbiórki: telemetria urządzeń, planowanie odbiorów i rozliczenia z operatorem kaucyjnym na platformie EDRS, nagrodzonej w MobiScale Incubator.",
+    "author": {"@type":"Organization","name":"NET4ZERO Sp. z o.o."},
+    "publisher": {"@type":"Organization","name":"NET4ZERO Sp. z o.o.","url":"https://www.net4zero.pl"},
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "image": "https://www.net4zero.pl/img/edrs-io-nagroda-mobiscale-2026.webp",
+    "mainEntityOfPage": {"@type":"WebPage","@id":"https://www.net4zero.pl/zarzadzanie-siecia-punktow-zbiorki"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"name":"Strona główna","item":"https://www.net4zero.pl/"},
+      {"@type":"ListItem","position":2,"name":"Wiedza","item":"https://www.net4zero.pl/wiedza"},
+      {"@type":"ListItem","position":3,"name":"Zarządzanie siecią punktów zbiórki"}
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Czym jest platforma EDRS?","acceptedAnswer":{"@type":"Answer","text":"EDRS to system rozliczeń sieci kaucyjnej, który rozwija NET4ZERO. Prowadzimy na nim wszystkie punkty zbiórki: dane z urządzeń, planowanie odbiorów surowca, rozliczenia z operatorem kaucyjnym i podgląd dla właścicieli punktów."}},
+      {"@type":"Question","name":"Skąd wiadomo, że automat jest pełny?","acceptedAnswer":{"@type":"Answer","text":"Urządzenia raportują stan zapełnienia na bieżąco, a platforma układa z tego kolejkę odbiorów. Odbiór planujemy zanim w urządzeniu zabraknie miejsca, więc mieszkaniec nie trafia na automat, który nie przyjmuje opakowań."}},
+      {"@type":"Question","name":"Jak sprawdzacie, czy rozliczenie się zgadza?","acceptedAnswer":{"@type":"Answer","text":"Zestawiamy trzy niezależne źródła: liczbę opakowań policzoną przez automat, potwierdzenia przyjęcia surowca i wyliczenie operatora kaucyjnego. Dopóki te trzy liczby nie dają tego samego wyniku, rozliczenie jest otwarte."}},
+      {"@type":"Question","name":"Co widzi właściciel punktu?","acceptedAnswer":{"@type":"Answer","text":"Liczbę przyjętych opakowań, stan zapełnienia urządzenia, historię odbiorów i rozliczenia opłat za obsługę opakowań. Dane są dostępne na bieżąco, bez czekania na zestawienie na koniec miesiąca."}},
+      {"@type":"Question","name":"Czy EDRS dostał jakąś nagrodę?","acceptedAnswer":{"@type":"Answer","text":"Tak. 29 września 2026 w Warszawie edrs.io zdobył nagrodę główną Demo Day drugiej edycji MobiScale Incubator."}}
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <style>@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(/fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
+  <link rel="stylesheet" href="/output.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .gradient-n4z { background: radial-gradient(120% 150% at 20% -20%, rgba(255,255,255,.18) 0%, rgba(255,255,255,0) 48%), linear-gradient(180deg, #38743F 0%, #2C6034 54%, #245129 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), inset 0 -1px 0 rgba(0,0,0,.34), inset 0 0 0 1px rgba(10,30,14,.5), 0 .5px .6px -.4px rgba(12,30,16,.32), 0 1.6px 1.9px -.8px rgba(12,30,16,.29), 0 4px 4.6px -1.2px rgba(12,30,16,.25), 0 9px 10px -1.7px rgba(12,30,16,.2), 0 18px 22px -2.2px rgba(12,30,16,.13); transition: background .22s ease, box-shadow .22s ease, transform .13s cubic-bezier(.2,.7,.3,1); }
+    .gradient-n4z:not(.rounded-full) { border-radius: 7px; }
+    .gradient-n4z:hover { opacity: 1; background: radial-gradient(120% 150% at 20% -20%, rgba(255,255,255,.24) 0%, rgba(255,255,255,0) 48%), linear-gradient(180deg, #3E7F46 0%, #31693A 54%, #28572D 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.26), inset 0 -1px 0 rgba(0,0,0,.34), inset 0 0 0 1px rgba(10,30,14,.5), 0 .6px .8px -.4px rgba(12,30,16,.34), 0 2px 2.4px -.8px rgba(12,30,16,.31), 0 5px 6px -1.2px rgba(12,30,16,.27), 0 12px 14px -1.7px rgba(12,30,16,.22), 0 24px 30px -2.2px rgba(12,30,16,.15); }
+    .gradient-n4z:active { transform: translateY(1px); box-shadow: inset 0 1px 2px rgba(0,0,0,.28), inset 0 0 0 1px rgba(10,30,14,.55), 0 .4px .5px -.4px rgba(12,30,16,.3), 0 1.2px 1.4px -.9px rgba(12,30,16,.24), 0 2.6px 3px -1.4px rgba(12,30,16,.18); }
+    .gradient-n4z:focus-visible { outline: 2px solid #245129; outline-offset: 3px; }
+    .gradient-text { background: linear-gradient(135deg, #4CAF50 0%, #03A9F4 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    .stat-big { font-size: 3rem; font-weight: 900; line-height: 1; background: linear-gradient(135deg, #4CAF50 0%, #03A9F4 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .pain-card { background: white; border-left: 4px solid #4CAF50; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .article-content h2 { font-size: 1.875rem; font-weight: 800; margin-top: 3rem; margin-bottom: 1rem; color: #0F172A; }
+    .article-content h3 { font-size: 1.25rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #0F172A; }
+    .article-content p { line-height: 1.75; margin-bottom: 1.25rem; color: #334155; font-size: 1.0625rem; }
+    .article-content ul { margin: 1rem 0 1.25rem 1.5rem; }
+    .article-content li { line-height: 1.75; margin-bottom: 0.5rem; color: #334155; list-style: disc; }
+    .article-content strong { color: #0F172A; }
+    .article-content a { color: #4CAF50; text-decoration: underline; }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NWN45P2K"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="border-b border-slate-100 sticky top-0 bg-white/95 backdrop-blur z-40">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="/" class="flex items-center gap-3">
+      <picture><source srcset="logo-160.webp 2x, logo-80.webp 1x" type="image/webp"><img src="logo-80.webp" alt="NET4ZERO" class="w-10 h-10" width="40" height="40"></picture>
+      <span class="font-bold text-xl">NET<span class="gradient-text">4</span>ZERO</span>
+    </a>
+    <a href="/" class="text-sm font-medium text-slate-700 hover:text-n4z-green">← Strona główna</a>
+  </div>
+</header>
+
+<section class="bg-n4z-cream py-16 px-6">
+  <div class="max-w-3xl mx-auto">
+    <nav class="text-sm text-slate-600 mb-6" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-n4z-green">Strona główna</a> · <a href="/wiedza" class="hover:text-n4z-green">Wiedza</a> · <span>Zarządzanie siecią punktów zbiórki</span>
+    </nav>
+    <p class="text-n4z-green font-semibold text-sm uppercase tracking-widest">Jak pracujemy · 6 minut czytania</p>
+    <h1 class="text-4xl sm:text-5xl font-black mt-4 leading-tight">Zarządzanie <span class="gradient-text">siecią punktów zbiórki</span> — jak to robimy.</h1>
+    <p class="text-slate-700 mt-6 text-lg">Jeden automat obsłuży jedna osoba z notesem. Przy kilkudziesięciu punktach w kilku miastach notes przestaje wystarczać. Dlatego sieć prowadzimy na własnej platformie.</p>
+    <p class="text-sm text-slate-500 mt-4">7 grudnia 2026 · NET4ZERO</p>
+  </div>
+</section>
+
+<main class="py-12 px-6">
+  <div class="max-w-3xl mx-auto article-content">
+
+    <h2>Problem, którego nie widać z zewnątrz</h2>
+
+    <p>Punkt zbiórki w systemie kaucyjnym wygląda prosto: mieszkaniec wrzuca butelkę, automat liczy, kaucja wraca na kartę. Od strony operatora sieci za tym jednym gestem stoją trzy rzeczy, które muszą się zgadzać co do sztuki — ile opakowań przyjęło urządzenie, ile surowca faktycznie wyjechało z punktu i ile <a href="/slownik/handling-fee-vs-clearing-fee">opłaty za obsługę</a> naliczył operator kaucyjny.</p>
+
+    <p>Dopóki punkt jest jeden, da się to sprawdzić ręcznie. Przy kilkudziesięciu urządzeniach różnych właścicieli, w kilku miastach, z odbiorami realizowanymi przez uprawnione firmy, ręczne sprawdzanie przestaje być możliwe — a każda niezgodność to albo pieniądze, których ktoś nie dostał, albo surowiec, którego nie da się rozliczyć.</p>
+
+    <h2>Platforma EDRS</h2>
+
+    <p>Do prowadzenia sieci rozwijamy własny system rozliczeń sieci kaucyjnej — <a href="https://edrs.io" rel="noopener">edrs.io</a>. Każda butelka i każda złotówka kaucji jest w nim widoczna w jednym panelu. Platforma robi cztery rzeczy:</p>
+
+    <h3>Telemetria urządzeń</h3>
+    <p>Urządzenia raportują stan zapełnienia i stan techniczny na bieżąco. Dzięki temu wiemy o pełnym automacie, zanim mieszkaniec stanie przed nim z torbą butelek — a właściciel punktu nie dowiaduje się o awarii z telefonu od zarządcy osiedla.</p>
+
+    <h3>Planowanie odbiorów</h3>
+    <p>Z danych o zapełnieniu platforma układa kolejkę odbiorów. Surowiec jedzie z punktu na palecie, posortowany według rodzaju, do punktu konsolidacyjnego. Opisujemy to szerzej w artykule o <a href="/anatomia-wdrozenia-recyklomatu">anatomii wdrożenia recyklomatu</a>.</p>
+
+    <h3>Rozliczenia, które muszą się zamknąć</h3>
+    <p>Tu wracają te trzy liczby. Zestawiamy dane z automatu, potwierdzenia przyjęcia surowca i wyliczenie operatora kaucyjnego. <strong>Dopóki nie dają tego samego wyniku, rozliczenie zostaje otwarte.</strong> To nie jest nadmiarowa ostrożność — kontrola krzyżowa jest jednym z mechanizmów, które opisujemy w <a href="/11-dobrych-praktyk-antyfraudowych">dobrych praktykach antyfraudowych</a>, bo system kaucyjny z definicji obraca gotówką zwracaną automatycznie.</p>
+
+    <h3>Podgląd dla właściciela punktu</h3>
+    <p>Właściciel urządzenia widzi liczbę przyjętych opakowań, zapełnienie, historię odbiorów i rozliczenia opłat — na bieżąco, nie w zestawieniu na koniec miesiąca. Przy jednym punkcie to wygoda. Przy kilku to jedyny sposób, żeby wiedzieć, który z nich zarabia.</p>
+
+    <h2>Nagroda MobiScale</h2>
+
+    <p>29 września 2026 w Warszawie edrs.io zdobył <strong>nagrodę główną Demo Day drugiej edycji MobiScale Incubator</strong>. Piszemy o tym nie dlatego, że nagrody coś rozliczają, tylko dlatego, że platforma bywa traktowana jako dodatek do automatu. Nie jest — to osobny produkt, który oceniali ludzie spoza branży kaucyjnej.</p>
+
+    <figure>
+      <img src="/img/edrs-io-nagroda-mobiscale-2026.webp" alt="Nagroda główna Demo Day MobiScale Incubator dla edrs.io, Warszawa, 29 września 2026" width="1200" height="800" loading="lazy" class="rounded-xl">
+      <figcaption class="text-sm text-slate-500 mt-2">Demo Day II edycji MobiScale Incubator, Warszawa, 29.09.2026.</figcaption>
+    </figure>
+
+    <h2>Dlaczego to ma znaczenie dla właściciela punktu</h2>
+
+    <p>Jeśli rozważasz <a href="/punkt-pod-klucz">własny punkt zbiórki pod klucz</a>, platforma jest tą częścią oferty, której nie widać na zdjęciu urządzenia, a która decyduje o tym, ile pracy punkt Ci zabierze. Bez niej właściciel punktu musiałby sam pilnować zapełnienia, sam umawiać odbiory i sam sprawdzać, czy wyliczenie operatora się zgadza.</p>
+
+    <p>Model, w którym jeden podmiot stawia urządzenie, a drugi prowadzi obsługę i rozliczenia, opisujemy w słowniku pod hasłem <a href="/slownik/recykling-osiedlowy">recykling osiedlowy</a>. Obowiązki sprawozdawcze, które z tego wynikają, zbieramy w hasłach <a href="/slownik/bdo">BDO</a> i <a href="/cbdok-centralna-baza-danych-opakowan">CBDOK</a>.</p>
+
+    <h2>Najczęstsze pytania</h2>
+
+    <h3>Czym jest platforma EDRS?</h3>
+    <p>EDRS to system rozliczeń sieci kaucyjnej, który rozwija NET4ZERO. Prowadzimy na nim wszystkie punkty zbiórki: dane z urządzeń, planowanie odbiorów surowca, rozliczenia z operatorem kaucyjnym i podgląd dla właścicieli punktów.</p>
+
+    <h3>Skąd wiadomo, że automat jest pełny?</h3>
+    <p>Urządzenia raportują stan zapełnienia na bieżąco, a platforma układa z tego kolejkę odbiorów. Odbiór planujemy zanim w urządzeniu zabraknie miejsca, więc mieszkaniec nie trafia na automat, który nie przyjmuje opakowań.</p>
+
+    <h3>Jak sprawdzacie, czy rozliczenie się zgadza?</h3>
+    <p>Zestawiamy trzy niezależne źródła: liczbę opakowań policzoną przez automat, potwierdzenia przyjęcia surowca i wyliczenie operatora kaucyjnego. Dopóki te trzy liczby nie dają tego samego wyniku, rozliczenie jest otwarte.</p>
+
+    <h3>Co widzi właściciel punktu?</h3>
+    <p>Liczbę przyjętych opakowań, stan zapełnienia urządzenia, historię odbiorów i rozliczenia opłat za obsługę opakowań. Dane są dostępne na bieżąco.</p>
+
+    <h3>Czy EDRS dostał jakąś nagrodę?</h3>
+    <p>Tak. 29 września 2026 w Warszawie edrs.io zdobył nagrodę główną Demo Day drugiej edycji MobiScale Incubator.</p>
+
+    <h2>Czytaj też</h2>
+
+    <ul>
+      <li><a href="/punkt-pod-klucz">Punkt pod klucz NET4ZERO</a> — gotowy punkt zbiórki dla inwestora.</li>
+      <li><a href="/slownik/handling-fee-vs-clearing-fee">Handling fee a clearing fee</a> — skąd bierze się przychód punktu.</li>
+      <li><a href="/11-dobrych-praktyk-antyfraudowych">11 dobrych praktyk antyfraudowych</a> — dlaczego kontrola krzyżowa jest konieczna.</li>
+      <li><a href="/rok-2026-pierwszy-pelny-rok-systemu">2026 — pierwszy pełny rok systemu kaucyjnego</a> — w jakim otoczeniu to działa.</li>
+      <li><a href="/o-nas">O NET4ZERO</a> — kto rozwija platformę.</li>
+    </ul>
+
+  </div>
+</main>
+
+<section class="py-16 px-6 bg-slate-900 text-white">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-4">Chcesz zobaczyć platformę na żywo?</h2>
+    <p class="text-slate-300 mb-8 text-lg">Pokażemy panel na przykładowych danych i wyjaśnimy, co widzi właściciel punktu.</p>
+    <a href="/punkt-pod-klucz#rozmowa" class="inline-block px-8 py-4 gradient-n4z text-white rounded-lg font-bold text-lg">Umów 30 minut rozmowy</a>
+    <p class="text-slate-400 text-sm mt-4">lub napisz: <a href="mailto:biuro@net4zero.pl" class="underline hover:text-white">biuro@net4zero.pl</a></p>
+  </div>
+</section>
+
+<footer class="bg-slate-950 text-slate-400 py-8 px-6">
+  <div class="max-w-5xl mx-auto text-center text-sm">
+    <p>© 2026 NET4ZERO Sp. z o.o. · KRS 0001132236 · Aleje Jerozolimskie 109/70, 02-011 Warszawa</p>
+    <p class="mt-2"><a href="/o-nas" class="hover:text-white">O nas</a> · <a href="/wiedza" class="hover:text-white">Wiedza</a> · <a href="/polityka-prywatnosci" class="hover:text-white">Polityka prywatności</a> · <a href="/polityka-cookies" class="hover:text-white">Polityka cookies</a> · <a href="/klauzula-rodo" class="hover:text-white">Klauzula RODO</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
