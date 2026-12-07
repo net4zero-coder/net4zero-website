@@ -93,3 +93,4 @@
 /recyklomat-spoldzielnia-ipz
 /slownik/rvm
 /wiedza
+/slownik/handling-fee
