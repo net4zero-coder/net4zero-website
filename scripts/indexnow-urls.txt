@@ -94,3 +94,16 @@
 /slownik/rvm
 /wiedza
 /slownik/handling-fee
+
+# P2 07.12.2026 — url spolki zaleznej w JSON-LD (zgloszone, 200 OK)
+/11-dobrych-praktyk-antyfraudowych
+/anatomia-wdrozenia-recyklomatu
+/bon-kaucyjny
+/cbdok-centralna-baza-danych-opakowan
+/fraudy-w-systemie-kaucyjnym
+/maszyny-rvm-minimalne-standardy
+/operatorzy-systemu-kaucyjnego
+/recyklomat-osiedlowy-vs-sklep
+/recyklomat-spoldzielnia-ipz
+/rok-2026-pierwszy-pelny-rok-systemu
+/ustawa-kaucyjna-2025
