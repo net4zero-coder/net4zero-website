@@ -107,3 +107,7 @@
 /recyklomat-spoldzielnia-ipz
 /rok-2026-pierwszy-pelny-rok-systemu
 /ustawa-kaucyjna-2025
+
+# 07.12.2026 — zasada 3.1, punkty osiedlowe uzupelniaja siec (zgloszone, 200 OK)
+/slownik/recykling-osiedlowy
+/anatomia-wdrozenia-recyklomatu
