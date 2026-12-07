@@ -118,3 +118,8 @@
 
 # 07.12.2026 — film na /punkt-pod-klucz plus VideoObject (zgloszone, 200 OK)
 /punkt-pod-klucz
+
+# 07.12.2026 — nowe tytuly i opisy pod zapytania z GSC (zgloszone, 200 OK)
+/gdzie-oddac-szklane-butelki
+/gdzie-oddac-butelki
+/slownik/handling-fee
