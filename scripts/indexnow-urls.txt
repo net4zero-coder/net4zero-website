@@ -111,3 +111,7 @@
 # 07.12.2026 — zasada 3.1, punkty osiedlowe uzupelniaja siec (zgloszone, 200 OK)
 /slownik/recykling-osiedlowy
 /anatomia-wdrozenia-recyklomatu
+
+# 07.12.2026 — zasada 3.3, progi zbiorki 77%/90% ze zrodlem art. 21a (zgloszone, 200 OK)
+/slownik/recykling-osiedlowy
+/slownik/goz
