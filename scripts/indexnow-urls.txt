@@ -123,3 +123,7 @@
 /gdzie-oddac-szklane-butelki
 /gdzie-oddac-butelki
 /slownik/handling-fee
+
+# 07.12.2026 — druga partia tytulow i opisow pod zapytania z GSC (zgloszone, 200 OK)
+/slownik/opakowanie-kaucyjne
+/zwrot-kaucji-gotowka-karta
