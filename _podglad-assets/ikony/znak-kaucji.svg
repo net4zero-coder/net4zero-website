@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 104" role="img" aria-label="Znak systemu kaucyjnego, kaucja 0,50 zł">
+  <g fill="none" stroke="#14181B" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M96 97 H7 V7 H42"/>
+    <path d="M68 7 H157 V97 H122"/>
+  </g>
+  <path d="M42 -8 L42 22 L61 7 Z" fill="#14181B"/>
+  <path d="M122 82 L122 112 L103 97 Z" fill="#14181B"/>
+  <g fill="#14181B" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="82" y="52" font-size="25">KAUCJA</text>
+    <text x="82" y="79" font-size="23">0,50 ZŁ</text>
+  </g>
+</svg>
